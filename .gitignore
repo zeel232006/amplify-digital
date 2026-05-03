@@ -1,0 +1,15 @@
+# Virtual environment
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+__pycache__/
+*.pyc
+*.pyo
+
+# Database credentials
+config.py
+
+# OS files
+.DS_Store
+Thumbs.db
